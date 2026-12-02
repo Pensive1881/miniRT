@@ -3,14 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   minirt.h                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: rrajni <rrajni@student.42berlin.de>        +#+  +:+       +#+        */
+/*   By: akasper <akasper@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 14:46:55 by rrajni            #+#    #+#             */
-/*   Updated: 2026/10/23 17:36:35 by rrajni           ###   ########.fr       */
+/*   Updated: 2026/11/30 16:07:28 by akasper          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef MINIRT_H
 # define MINIRT_H
 
 # include <math.h>
