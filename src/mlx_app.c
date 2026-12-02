@@ -6,7 +6,7 @@
 /*   By: akasper <akasper@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 14:39:38 by rrajni            #+#    #+#             */
-/*   Updated: 2026/11/24 13:58:14 by akasper          ###   ########.fr       */
+/*   Updated: 2026/12/02 19:32:07 by rrajni           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,9 +16,7 @@ static	void	mlx_destroy_connection(t_mlx *mlx)
 {
 	if (!mlx->connection)
 		return ;
-#ifdef __linux__
 	mlx_destroy_display(mlx->connection);
-#endif
 	free(mlx->connection);
 	mlx->connection = NULL;
 }
