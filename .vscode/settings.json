@@ -1,0 +1,6 @@
+{
+	"codam-norminette-3.command": "${workspaceFolder}/.venv/bin/norminette",
+	"codam-norminette-3.fileregex": "\\.[ch]$",
+	"editor.insertSpaces": false,
+	"editor.tabSize": 4
+}
