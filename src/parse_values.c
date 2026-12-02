@@ -11,8 +11,6 @@
 /* ************************************************************************** */
 
 #include "minirt.h"
-//#include <float.h>
-//#include <limits.h>
 
 static	int	parse_sign(const char **str)
 {

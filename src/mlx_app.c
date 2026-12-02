@@ -12,7 +12,7 @@
 
 #include "minirt.h"
 
-static	void	mlx_destroy_connection(t_mlx *mlx)
+/*static	void	mlx_destroy_connection(t_mlx *mlx)
 {
 	if (!mlx->connection)
 		return ;
@@ -39,7 +39,7 @@ int	handle_key(int keycode, t_mlx *mlx)
 	if (keycode == ESC_KEY)
 		mlx_close(mlx);
 	return (0);
-}
+}*/
 
 void	mlx_put_pixel(t_mlx *mlx, int x, int y, int color)
 {

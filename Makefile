@@ -47,6 +47,7 @@ SRCS		= src/main.c \
 			  src/parse_elements.c \
 			  src/parse_scene.c \
 			  src/mlx_app.c \
+			  src/mlx_app_utils.c \
 			  src/render.c \
 			  src/lighting.c \
 			  src/lighting_utils.c \
