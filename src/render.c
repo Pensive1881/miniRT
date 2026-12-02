@@ -100,7 +100,11 @@ static	void	render_pixel(t_scene *scene, t_mlx *mlx, int x, int y)
 	px = (t_px){x, y, scene->width, scene->height};
 	ray = get_ray(&scene->camera, px);
 	if (find_closest_hit(scene, ray, &hit))
+	{
+		if (vec3_dot(hit.normal, ray.dir) > 0.0)
+			hit.normal = vec3_scale(hit.normal, -1.0);
 		colour = shade(scene, hit.object->color, hit.point, hit.normal);
+	}
 	else
 		colour = vec3(20, 20, 40);
 	mlx_put_pixel(mlx, x, y, vec3_to_colour(colour));
