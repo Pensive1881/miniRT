@@ -6,33 +6,17 @@
 /*   By: akasper <akasper@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 14:39:38 by rrajni            #+#    #+#             */
-/*   Updated: 2026/11/24 13:58:14 by akasper          ###   ########.fr       */
+/*   Updated: 2026/12/02 19:32:07 by rrajni           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "minirt.h"
 
-#ifdef __linux__
-
-static void	destroy_display(t_mlx *mlx)
-{
-	mlx_destroy_display(mlx->connection);
-}
-
-#else
-
-static void	destroy_display(t_mlx *mlx)
-{
-	(void)mlx;
-}
-
-#endif
-
 static	void	mlx_destroy_connection(t_mlx *mlx)
 {
 	if (!mlx->connection)
 		return ;
-	destroy_display(mlx);
+	mlx_destroy_display(mlx->connection);
 	free(mlx->connection);
 	mlx->connection = NULL;
 }
@@ -63,7 +47,7 @@ void	mlx_put_pixel(t_mlx *mlx, int x, int y, int color)
 
 	if (x < 0 || x >= mlx->width || y < 0 || y >= mlx->height)
 		return ;
-	destination = mlx->pixels 
+	destination = mlx->pixels
 		+ (y * mlx->line_length + x * (mlx->bits_per_pixel / 8));
 	*(unsigned int *)destination = (unsigned int)color;
 }
